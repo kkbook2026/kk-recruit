@@ -1,14 +1,14 @@
 {
  "v": 1,
- "updated_at": "2026-12-01T05:12:45.009Z",
+ "updated_at": "2026-12-01T11:54:26.651Z",
  "schedule_vn": [
   "06:17",
   "18:17"
  ],
  "by_employer": {
   "vn-18-vng-corporation": 76,
-  "global-15-jpmorgan-chase": 20,
   "global-04-amazon": 34,
+  "global-15-jpmorgan-chase": 20,
   "global-26-oracle": 20,
   "global-13-johnson-johnson": 22,
   "global-06-nvidia": 53,
@@ -24,17 +24,10 @@
  "sources_ok": 6,
  "employers_checked": 100,
  "requests": 259,
- "duration_s": 213,
+ "duration_s": 216,
  "kept_stale": 81,
  "degraded": false,
  "runs": [
-  {
-   "at": "2026-11-11T09:51:56.133Z",
-   "total": 629,
-   "vn": 280,
-   "new": 347,
-   "ok": 24
-  },
   {
    "at": "2026-11-11T18:44:33.633Z",
    "total": 628,
@@ -443,6 +436,13 @@
   },
   {
    "at": "2026-12-01T05:12:45.009Z",
+   "total": 261,
+   "vn": 128,
+   "new": 150,
+   "ok": 6
+  },
+  {
+   "at": "2026-12-01T11:54:26.651Z",
    "total": 261,
    "vn": 128,
    "new": 150,
