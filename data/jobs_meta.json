@@ -1,41 +1,31 @@
 {
  "v": 1,
- "updated_at": "2026-12-03T01:06:42.719Z",
+ "updated_at": "2026-12-03T13:33:48.372Z",
  "schedule_vn": [
   "06:17",
   "18:17"
  ],
  "by_employer": {
-  "global-26-oracle": 20,
+  "vn-18-vng-corporation": 75,
   "global-15-jpmorgan-chase": 20,
   "global-04-amazon": 33,
+  "global-26-oracle": 20,
   "global-29-netflix": 10,
   "global-47-tencent": 20,
-  "vn-18-vng-corporation": 74,
-  "global-13-johnson-johnson": 22,
-  "global-06-nvidia": 53,
-  "vn-04-samsung-electronics-vietnam": 5,
-  "vn-25-intel-products-vietnam": 6
+  "vn-04-samsung-electronics-vietnam": 5
  },
- "total": 263,
- "vn": 130,
- "intl": 133,
- "new_24h": 69,
- "employers_with_jobs": 10,
+ "total": 183,
+ "vn": 90,
+ "intl": 93,
+ "new_24h": 67,
+ "employers_with_jobs": 7,
  "sources_ok": 6,
  "employers_checked": 100,
- "requests": 266,
- "duration_s": 221,
- "kept_stale": 86,
+ "requests": 265,
+ "duration_s": 220,
+ "kept_stale": 5,
  "degraded": false,
  "runs": [
-  {
-   "at": "2026-11-13T03:27:40.391Z",
-   "total": 632,
-   "vn": 279,
-   "new": 312,
-   "ok": 24
-  },
   {
    "at": "2026-11-13T10:00:43.805Z",
    "total": 628,
@@ -447,6 +437,13 @@
    "total": 263,
    "vn": 130,
    "new": 69,
+   "ok": 6
+  },
+  {
+   "at": "2026-12-03T13:33:48.372Z",
+   "total": 183,
+   "vn": 90,
+   "new": 67,
    "ok": 6
   }
  ]
