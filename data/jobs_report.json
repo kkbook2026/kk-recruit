@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated_at": "2026-12-08T22:27:17.748Z",
+ "updated_at": "2026-12-09T07:43:32.971Z",
  "policy": {
   "vnLimit": 300,
   "intlLimit": 20,
@@ -11,29 +11,29 @@
   "concurrency": 6
  },
  "stats": {
-  "total": 197,
-  "vn": 104,
+  "total": 194,
+  "vn": 101,
   "intl": 93,
-  "new_24h": 76,
+  "new_24h": 75,
   "employers_with_jobs": 7,
-  "sources_ok": 7,
+  "sources_ok": 6,
   "employers_checked": 100,
-  "requests": 269,
-  "duration_s": 234,
-  "kept_stale": 0,
+  "requests": 260,
+  "duration_s": 228,
+  "kept_stale": 13,
   "degraded": false
  },
  "net": {
-  "requests": 269,
-  "rate_limited": 26,
-  "retries": 20,
-  "waited_s": 515,
-  "skipped": 24,
+  "requests": 260,
+  "rate_limited": 23,
+  "retries": 19,
+  "waited_s": 411,
+  "skipped": 28,
   "blocked": [
    "*.myworkdayjobs.com"
   ],
   "retry_pass": {
-   "tried": 18,
+   "tried": 19,
    "recovered": 0
   }
  },
@@ -47,7 +47,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 2491,
+   "ms": 2483,
    "error": "HTTP 404",
    "tried": []
   },
@@ -60,7 +60,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 894,
+   "ms": 861,
    "error": "HTTP 403",
    "tried": [
     {
@@ -79,7 +79,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 2567,
+   "ms": 2444,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -92,7 +92,7 @@
    "jobs": 34,
    "vn": 14,
    "total": 10000,
-   "ms": 2045,
+   "ms": 1937,
    "error": "",
    "tried": [
     {
@@ -111,7 +111,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 2158,
+   "ms": 3387,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -125,12 +125,12 @@
    "vn": 0,
    "total": 0,
    "ms": 0,
-   "error": "HTTP 429",
+   "error": "HTTP 429 (robots.txt)",
    "tried": [
     {
      "key": "workday:NVIDIAExternalCareerSite",
      "ok": false,
-     "error": "HTTP 429"
+     "error": "HTTP 429 (robots.txt)"
     }
    ],
    "retried": true
@@ -144,7 +144,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 921,
+   "ms": 883,
    "error": "HTTP 403",
    "tried": []
   },
@@ -177,7 +177,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1088,
+   "ms": 997,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -190,7 +190,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1467,
+   "ms": 1608,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -223,7 +223,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 2866,
+   "ms": 3180,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -236,13 +236,13 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1,
-   "error": "HTTP 429",
+   "ms": 0,
+   "error": "HTTP 429 (robots.txt)",
    "tried": [
     {
      "key": "workday:JJ",
      "ok": false,
-     "error": "HTTP 429"
+     "error": "HTTP 429 (robots.txt)"
     }
    ],
    "retried": true
@@ -275,8 +275,8 @@
    "source": "oracle:jpmc/CX_1001",
    "jobs": 20,
    "vn": 0,
-   "total": 6440,
-   "ms": 13594,
+   "total": 6430,
+   "ms": 17286,
    "error": "",
    "tried": [
     {
@@ -295,7 +295,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 879,
+   "ms": 885,
    "error": "HTTP 403",
    "tried": []
   },
@@ -308,7 +308,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 20000,
+   "ms": 20001,
    "error": "hết thời gian chờ (robots.txt)",
    "tried": []
   },
@@ -321,7 +321,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1262,
+   "ms": 1217,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -334,7 +334,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 2532,
+   "ms": 2531,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -347,7 +347,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 2464,
+   "ms": 2514,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -380,7 +380,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 3397,
+   "ms": 3370,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -393,7 +393,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1690,
+   "ms": 1675,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -426,7 +426,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 951,
+   "ms": 985,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -438,8 +438,8 @@
    "source": "oracle:eeho/CX_45001",
    "jobs": 20,
    "vn": 0,
-   "total": 3029,
-   "ms": 12897,
+   "total": 3045,
+   "ms": 30991,
    "error": "",
    "tried": [
     {
@@ -458,7 +458,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 817,
+   "ms": 826,
    "error": "HTTP 403",
    "tried": []
   },
@@ -490,8 +490,8 @@
    "source": "eightfold:netflix.com",
    "jobs": 10,
    "vn": 0,
-   "total": 443,
-   "ms": 1827,
+   "total": 447,
+   "ms": 1823,
    "error": "",
    "tried": [
     {
@@ -550,7 +550,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 3536,
+   "ms": 3306,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -563,7 +563,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 822,
+   "ms": 828,
    "error": "HTTP 403",
    "tried": []
   },
@@ -576,7 +576,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 2434,
+   "ms": 3589,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -589,7 +589,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 3257,
+   "ms": 2804,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -602,7 +602,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 2634,
+   "ms": 2757,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -615,7 +615,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 960,
+   "ms": 1061,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -648,7 +648,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 2849,
+   "ms": 2793,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -681,7 +681,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 914,
+   "ms": 938,
    "error": "HTTP 403",
    "tried": []
   },
@@ -734,7 +734,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 863,
+   "ms": 887,
    "error": "HTTP 403",
    "tried": []
   },
@@ -747,7 +747,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 880,
+   "ms": 903,
    "error": "HTTP 403",
    "tried": []
   },
@@ -760,7 +760,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1889,
+   "ms": 2038,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -773,7 +773,7 @@
    "jobs": 20,
    "vn": 0,
    "total": 2035,
-   "ms": 1650,
+   "ms": 2182,
    "error": "",
    "tried": [
     {
@@ -792,7 +792,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 3501,
+   "ms": 3331,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -805,7 +805,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 2911,
+   "ms": 2105,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -818,7 +818,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 2576,
+   "ms": 2481,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -831,7 +831,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 3047,
+   "ms": 2873,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -844,7 +844,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 4193,
+   "ms": 3932,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -857,7 +857,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1789,
+   "ms": 1703,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -870,7 +870,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 36300,
+   "ms": 35475,
    "error": "HTTP 429 (robots.txt)",
    "tried": [
     {
@@ -890,7 +890,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 857,
+   "ms": 860,
    "error": "HTTP 403",
    "tried": []
   },
@@ -903,7 +903,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1435,
+   "ms": 1246,
    "error": "HTTP 403",
    "tried": []
   },
@@ -916,7 +916,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 2282,
+   "ms": 1642,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -929,7 +929,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 4501,
+   "ms": 2919,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -942,7 +942,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1701,
+   "ms": 1702,
    "error": "hết thời gian chờ (robots.txt)",
    "tried": []
   },
@@ -955,7 +955,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 10537,
+   "ms": 3527,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -968,7 +968,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 3998,
+   "ms": 4019,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -981,7 +981,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1328,
+   "ms": 1039,
    "error": "HTTP 403",
    "tried": []
   },
@@ -994,7 +994,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1234,
+   "ms": 1069,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1007,7 +1007,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 4328,
+   "ms": 3805,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1020,7 +1020,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 2880,
+   "ms": 2878,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1033,7 +1033,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 3479,
+   "ms": 3392,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1046,7 +1046,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 2088,
+   "ms": 2198,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1056,16 +1056,16 @@
    "region": "VN",
    "status": "ok",
    "source": "json:career.vng.com.vn",
-   "jobs": 80,
-   "vn": 77,
-   "total": 80,
-   "ms": 10289,
+   "jobs": 77,
+   "vn": 74,
+   "total": 77,
+   "ms": 10042,
    "error": "",
    "tried": [
     {
      "key": "json:career.vng.com.vn",
      "ok": true,
-     "jobs": 80
+     "jobs": 77
     }
    ]
   },
@@ -1078,7 +1078,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 7534,
+   "ms": 5827,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1091,7 +1091,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 5023,
+   "ms": 5032,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1104,7 +1104,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 4622,
+   "ms": 3946,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1117,7 +1117,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1973,
+   "ms": 2503,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1130,7 +1130,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 36403,
+   "ms": 38131,
    "error": "HTTP 429 (robots.txt)",
    "tried": [
     {
@@ -1150,7 +1150,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 838,
+   "ms": 873,
    "error": "HTTP 403",
    "tried": []
   },
@@ -1158,20 +1158,21 @@
    "id": "vn-25-intel-products-vietnam",
    "name": "Intel Products Vietnam",
    "region": "VN",
-   "status": "ok",
-   "source": "workday:intel/External",
-   "jobs": 13,
-   "vn": 13,
-   "total": 920,
-   "ms": 60888,
-   "error": "",
+   "status": "error",
+   "source": "",
+   "jobs": 0,
+   "vn": 0,
+   "total": 0,
+   "ms": 0,
+   "error": "HTTP 429 (robots.txt)",
    "tried": [
     {
-     "key": "workday:intel/External",
-     "ok": true,
-     "jobs": 13
+     "key": "workday:External",
+     "ok": false,
+     "error": "HTTP 429 (robots.txt)"
     }
-   ]
+   ],
+   "retried": true
   },
   {
    "id": "vn-26-bosch-vietnam",
@@ -1182,7 +1183,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 183,
+   "ms": 166,
    "error": "robots.txt không cho phép",
    "tried": [
     {
@@ -1201,7 +1202,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1336,
+   "ms": 1045,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1214,7 +1215,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1132,
+   "ms": 1079,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1227,7 +1228,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 2650,
+   "ms": 2315,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1240,7 +1241,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 816,
+   "ms": 820,
    "error": "HTTP 403",
    "tried": []
   },
@@ -1253,7 +1254,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1869,
+   "ms": 2224,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1266,7 +1267,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 816,
+   "ms": 828,
    "error": "HTTP 403",
    "tried": []
   },
@@ -1279,7 +1280,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 12541,
+   "ms": 13072,
    "error": "hết thời gian chờ (robots.txt)",
    "tried": []
   },
@@ -1292,7 +1293,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 8352,
+   "ms": 5747,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1305,7 +1306,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 4208,
+   "ms": 4117,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1318,7 +1319,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 4157,
+   "ms": 3945,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1331,7 +1332,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 0,
+   "ms": 1,
    "error": "HTTP 429 (robots.txt)",
    "tried": [
     {
@@ -1351,7 +1352,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 4743,
+   "ms": 2605,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1364,7 +1365,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 4500,
+   "ms": 4182,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1397,7 +1398,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 5021,
+   "ms": 6392,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1410,7 +1411,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 4425,
+   "ms": 5450,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1423,7 +1424,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 4650,
+   "ms": 3418,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1436,7 +1437,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1497,
+   "ms": 822,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1449,7 +1450,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 3372,
+   "ms": 2692,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1462,7 +1463,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1678,
+   "ms": 2259,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   },
@@ -1475,7 +1476,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 886,
+   "ms": 869,
    "error": "HTTP 403",
    "tried": []
   },
@@ -1488,7 +1489,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 1272,
+   "ms": 1240,
    "error": "HTTP 403",
    "tried": []
   },
@@ -1501,7 +1502,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 850,
+   "ms": 883,
    "error": "HTTP 403",
    "tried": []
   },
@@ -1514,7 +1515,7 @@
    "jobs": 0,
    "vn": 0,
    "total": 0,
-   "ms": 3652,
+   "ms": 3631,
    "error": "chưa có kênh dữ liệu máy đọc được",
    "tried": []
   }
