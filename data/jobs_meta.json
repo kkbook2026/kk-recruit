@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated_at": "2026-12-25T09:31:40.493Z",
+ "updated_at": "2026-12-25T17:50:28.807Z",
  "schedule_vn": [
   "06:17",
   "18:17"
@@ -20,22 +20,15 @@
  "total": 271,
  "vn": 136,
  "intl": 135,
- "new_24h": 99,
+ "new_24h": 21,
  "employers_with_jobs": 10,
  "sources_ok": 5,
  "employers_checked": 100,
- "requests": 257,
- "duration_s": 227,
+ "requests": 256,
+ "duration_s": 219,
  "kept_stale": 111,
  "degraded": false,
  "runs": [
-  {
-   "at": "2026-12-05T11:12:49.529Z",
-   "total": 179,
-   "vn": 86,
-   "new": 69,
-   "ok": 6
-  },
   {
    "at": "2026-12-05T19:22:03.005Z",
    "total": 189,
@@ -447,6 +440,13 @@
    "total": 271,
    "vn": 136,
    "new": 99,
+   "ok": 5
+  },
+  {
+   "at": "2026-12-25T17:50:28.807Z",
+   "total": 271,
+   "vn": 136,
+   "new": 21,
    "ok": 5
   }
  ]
