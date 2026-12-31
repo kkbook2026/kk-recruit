@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated_at": "2026-12-30T18:31:48.714Z",
+ "updated_at": "2026-12-31T03:43:45.528Z",
  "schedule_vn": [
   "06:17",
   "18:17"
@@ -9,8 +9,8 @@
   "vn-18-vng-corporation": 81,
   "global-04-amazon": 32,
   "global-15-jpmorgan-chase": 20,
-  "global-11-unilever": 20,
   "global-26-oracle": 20,
+  "global-11-unilever": 20,
   "global-08-samsung-electronics": 19,
   "vn-23-unilever-vietnam": 19,
   "vn-04-samsung-electronics-vietnam": 7,
@@ -22,22 +22,15 @@
  "total": 269,
  "vn": 135,
  "intl": 134,
- "new_24h": 116,
+ "new_24h": 70,
  "employers_with_jobs": 12,
  "sources_ok": 6,
  "employers_checked": 100,
- "requests": 254,
- "duration_s": 222,
+ "requests": 255,
+ "duration_s": 219,
  "kept_stale": 86,
  "degraded": false,
  "runs": [
-  {
-   "at": "2026-12-11T04:29:32.735Z",
-   "total": 194,
-   "vn": 101,
-   "new": 66,
-   "ok": 6
-  },
   {
    "at": "2026-12-11T12:06:34.605Z",
    "total": 193,
@@ -449,6 +442,13 @@
    "total": 269,
    "vn": 135,
    "new": 116,
+   "ok": 6
+  },
+  {
+   "at": "2026-12-31T03:43:45.528Z",
+   "total": 269,
+   "vn": 135,
+   "new": 70,
    "ok": 6
   }
  ]
